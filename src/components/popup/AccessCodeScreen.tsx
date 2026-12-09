@@ -12,7 +12,6 @@ import axios from "axios";
 
 // General
 import Logo from "../../assets/general/Logo";
-import { set } from "mongoose";
 
 export default function AccessCodeScreen() {
   const { userInfo, setUserInfo } = usePopup();

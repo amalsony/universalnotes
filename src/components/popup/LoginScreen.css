@@ -1,22 +1,105 @@
+/* Signed-out welcome screen. Every rule is scoped to .login-screen-* so
+   nothing else in the popup changes. */
+
 .login-screen-container {
+  box-sizing: border-box;
   width: 100%;
-  height: 242px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 1.5rem;
+  align-items: stretch;
+  padding: 18px 22px 20px;
   background-color: #fff;
-  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  color: #0f1419;
+  text-align: left;
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter,
+    Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
-.login-screen-logo-container {
-  margin-bottom: 1.5rem;
+.login-screen-brand {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 6px;
+  color: #0f1419;
+  text-decoration: none;
 }
 
-.login-screen-information {
-  font-size: 0.8rem;
-  text-align: center;
-  color: #444;
-  margin: 1.5rem 1rem 0 1rem;
+.login-screen-brand-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.login-screen-title {
+  margin: 18px 0 0;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: #0f1419;
+  text-wrap: balance;
+}
+
+.login-screen-features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.login-screen-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.login-screen-feature-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: rgba(10, 150, 251, 0.1);
+  color: #0a96fb;
+}
+
+.login-screen-feature-title {
+  display: block;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.login-screen-feature-body {
+  display: block;
+  color: #536471;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.login-screen-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #e1e8ed;
+}
+
+.login-screen-footer .gsi-material-button {
+  /* ContinueWithGoogle sets width: 240px inline */
+  width: 100% !important;
+  max-width: none;
+  height: 40px;
+}
+
+.login-screen-fineprint {
+  margin: 0;
+  color: #536471;
+  font-size: 12px;
 }
